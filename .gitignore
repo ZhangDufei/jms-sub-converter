@@ -1,0 +1,9 @@
+# Local secrets & Wrangler state
+.dev.vars
+.env
+.env.*
+.wrangler/
+wrangler.toml
+node_modules/
+.DS_Store
+Thumbs.db

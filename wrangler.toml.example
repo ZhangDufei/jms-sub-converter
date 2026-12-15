@@ -1,0 +1,9 @@
+name = "jms-sub-converter"
+main = "worker.js"
+compatibility_date = "2026-01-01"
+
+# Do NOT put secrets here. Configure them via Cloudflare Dashboard
+# (Settings -> Variables and Secrets) or `npx wrangler secret put <NAME>`:
+#   JMS_SERVICE
+#   JMS_ID
+#   ACCESS_TOKEN
